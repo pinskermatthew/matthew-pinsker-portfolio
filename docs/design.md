@@ -94,6 +94,7 @@ The site is designed phone-first. Test at 360, 768, and 1280px wide, and at a ph
 | --- | --- | --- |
 | Sample card | Selected work | Small-caps product label, serif title with arrow, summary, Audience and My role details, tool tags. Samples are separated by a dashed rule and `--space-xl`. |
 | Approach item | How I work with AI | Monospace number (01, 02, 03) in the accent color beside a serif title and muted text |
+| Skills list | Skills and tools | Groups sit in columns that wrap with the width. Items use tighter line spacing (1.4) than the gap between them (`--space-sm`), so a wrapped item reads as one item. No indent on wrapped lines. |
 | Experience entry | Experience | Dates (monospace), company (serif), role, optional note. Dates stay aligned whatever the company name's length. |
 | Tool tag | Sample cards | Monospace, muted text on `--color-chip-bg`, 4px radius |
 | External link | Everywhere | `ExternalLink` component: opens a new tab, adds a ↗ arrow, announces "(opens in a new tab)" to screen readers |
