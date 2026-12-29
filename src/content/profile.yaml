@@ -8,8 +8,7 @@
   summary: >-
     I'm a senior technical writer with 7+ years of experience leading developer
     documentation. I partner with engineering, product, and UX teams from
-    planning to release, test every workflow I document, and use AI to deliver
-    accurate docs faster.
+    planning to release, and use AI to deliver accurate docs faster.
   # Shown in search results and link previews; written in third person because
   # it describes the page. Aim for about 140-160 characters.
   description: >-
@@ -23,8 +22,8 @@
   approach:
     - title: I own the outcome
       body: >-
-        AI drafts fast. I decide the audience, structure, and what ships, and I
-        check every page for technical accuracy.
+        AI drafts fast. I decide the audience, structure, and what ships, and I'm
+        accountable for its technical accuracy.
     - title: I build workflows, not one-off prompts
       body: >-
         I turn repeatable docs tasks, like style reviews and release updates, into
@@ -40,7 +39,7 @@
         - Developer and API documentation
         - In-product and UI content
         - Information architecture
-        - Product and workflow testing
+        - Technical review and validation
         - Peer review and mentoring
     - group: Docs as code
       items:
@@ -62,7 +61,7 @@
     - company: Postman
       role: Senior Technical Writer
       start: '2022'
-      note: Promoted from Technical Writer in 2025.
+      note: Joined as a Technical Writer in 2022. Promoted to Senior Technical Writer in 2025.
     - company: MarkLogic (now part of Progress Software)
       role: Senior Technical Writer
       start: '2019'

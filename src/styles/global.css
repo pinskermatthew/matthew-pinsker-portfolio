@@ -534,8 +534,14 @@ dl {
   color: var(--color-muted);
 }
 
+/* Tighter leading within an item and more space between items, so a wrapped
+   line reads as part of the item above it. */
+.skills li {
+  line-height: 1.4;
+}
+
 .skills li + li {
-  margin-top: var(--space-xs);
+  margin-top: var(--space-sm);
 }
 
 /* Experience: dates sit above the company name on phones and in their own
